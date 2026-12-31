@@ -1,0 +1,12 @@
+---
+description: GBDK C/header coverage limitation for Codefence scans
+globs:
+  - "**/*"
+alwaysApply: true
+---
+
+# GBDK C/header coverage limitation
+
+Codefence 0.3.0 does not scan `.c` or `.h` files. A passing Codefence scan or pre-commit hook is not GBDK C security validation. Continue to use C-aware review and see [the Codefence guide](../../docs/codefence.md).
+
+This rule is separate from Codefence's managed `codefence-guardrails.mdc` file so installer upgrades do not remove the warning.
