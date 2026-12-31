@@ -39,7 +39,7 @@
         {
             "label": "Build and Run in Emulicious",
             "type": "shell",
-            "command": "make all && Emulicious obj/GBCTemplate.gbc",
+            "command": "make all && make run",
             "group": "build",
             "problemMatcher": []
         }

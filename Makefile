@@ -9,12 +9,15 @@ LIB :=
 CPATH :=
 export INCLUDE LIB CPATH
 
-# Emulicious executable (can be overridden via env or CLI)
-# On Windows prefer the bundled `Emulicious.exe`.
-# On Unix-like systems prefer a system `Emulicious` binary if available,
-# otherwise fall back to `java -jar Emulicious.jar` if that file exists.
+# Emulicious executable (can be overridden via env or CLI).
+# EMULICIOUS_HOME may point to the directory containing Emulicious.exe
+# (Windows) or Emulicious.jar (Linux/macOS). EMULICIOUS overrides it.
+# Without EMULICIOUS_HOME, Unix-like systems prefer a system Emulicious
+# binary, then a local Emulicious.jar, before falling back to Emulicious.
 ifeq ($(OS),Windows_NT)
-EMULICIOUS ?= Emulicious.exe
+EMULICIOUS ?= $(if $(EMULICIOUS_HOME),$(EMULICIOUS_HOME)/Emulicious.exe,Emulicious.exe)
+else ifneq ($(EMULICIOUS_HOME),)
+EMULICIOUS ?= java -jar $(EMULICIOUS_HOME)/Emulicious.jar
 else
 EMULICIOUS ?= $(shell (command -v Emulicious >/dev/null 2>&1 && echo Emulicious) || \
 				(command -v emulicious >/dev/null 2>&1 && echo emulicious) || \

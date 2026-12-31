@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://github.com/kadraman/GBDK-QuickStart#build-instructions
+    about: Check the README before opening an issue.
+  - name: Spec process
+    url: https://github.com/kadraman/GBDK-QuickStart/blob/main/specs/README.md
+    about: Read how behavior changes are specified and tracked.

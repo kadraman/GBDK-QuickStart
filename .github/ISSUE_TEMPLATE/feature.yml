@@ -1,0 +1,39 @@
+name: Feature
+description: Request a new game, library, asset, or tooling improvement
+title: "[Feature]: "
+labels:
+  - enhancement
+  - needs triage
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this for a product idea or improvement. Behavior changes will be traced to a specification before implementation.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: Describe the current limitation and who it affects.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe the desired player, developer, or tooling experience.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Relevant states, sprites, assets, or build targets
+      description: Link related files or specs when known.

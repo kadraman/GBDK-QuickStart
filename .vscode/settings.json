@@ -1,3 +1,7 @@
 {
-    "emulicious-debugger.emuliciousPath": "C:\\Tools\\Emulicious"
+    // Windows: uncomment this entry and comment out the Linux/OS X entry.
+    // "emulicious-debugger.emuliciousPath": "C:\\Tools\\Emulicious",
+
+    // Linux / OS X: uncomment this entry and comment out the Windows entry.
+    "emulicious-debugger.emuliciousPath": "/Users/klee/.local/share/emulicious"
 }

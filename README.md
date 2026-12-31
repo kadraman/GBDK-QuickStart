@@ -443,7 +443,7 @@ As your game grows, the linker will automatically allocate additional banks (ROM
 - **Keep** `main.c` and ISRs in Bank 0 (no `#pragma bank 255`)
 - **Run** `make romusage` to monitor bank usage
 
-See [`.github/copilot-instructions.md`](.github/copilot-instructions.md) for the complete autobanking workflow rules.
+See the [shared agent guide](docs/agent-instructions.md) for the complete autobanking workflow rules. The canonical entry point for all coding agents is [`AGENTS.md`](AGENTS.md).
 
 ---
 
@@ -634,6 +634,12 @@ make run
 ### Add sound
 
 GBDK-2020 provides `<gb/sound.h>` for DMG/GBC audio channels. See the [GBDK-2020 docs](https://gbdk-2020.github.io/gbdk-2020/docs/api/gb_2sound_8h.html).
+
+---
+
+## Contributing and specifications
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development and pull-request workflows. Behavior changes use the spec-driven process in [specs/README.md](specs/README.md); use [specs/STATUS.md](specs/STATUS.md) to find active and shipped specifications.
 
 ---
 

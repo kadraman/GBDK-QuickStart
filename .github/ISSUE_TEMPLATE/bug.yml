@@ -1,0 +1,83 @@
+name: Bug
+description: Report a problem with the game, library, assets, or build
+title: "[Bug]: "
+labels:
+  - bug
+  - needs triage
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please include enough detail to reproduce the problem with the ROM or build.
+
+  - type: input
+    id: version
+    attributes:
+      label: Affected version or commit
+      placeholder: "main @ 7f8ea99"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly and concisely.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Build or open the ROM.
+        2. Perform an action.
+        3. Observe the result.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Critical (crash or corrupt ROM)
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+
+  - type: dropdown
+    id: runtime
+    attributes:
+      label: Emulator or hardware
+      options:
+        - Emulicious
+        - SameBoy
+        - BGB
+        - Physical Game Boy Color
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: platform
+    attributes:
+      label: Host OS and version
+      placeholder: "macOS 15.2"
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Build output, logs, or screenshots
+      description: Include relevant output and the ROM or asset involved, if applicable.

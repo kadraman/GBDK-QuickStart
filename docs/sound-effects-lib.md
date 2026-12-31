@@ -49,7 +49,7 @@
 │     └─ main.c
 ├─ docs/
 │  └─ SFX.md
-├─ copilot-instructions.md
+├─ AGENTS.md
 └─ Makefile
 ```
 
@@ -159,7 +159,7 @@ sfx_set_music_mask(SFX_CH1 | SFX_CH2 | SFX_CH3);
 ## 11) Copilot prompt snippets (paste into Copilot Chat)
 
 - **Create header**
-  > Create `include/sfx.h` implementing the API from the repo’s copilot-instructions and Page. Use C89, include enums/structs, and `extern "C"` guards. No dynamic allocation.
+  > Create `include/sfx.h` implementing the API from the repo’s AGENTS.md and Page. Use C89, include enums/structs, and `extern "C"` guards. No dynamic allocation.
 
 - **Implement runtime**
   > Implement `src/sfx.c` per the instructions: per-channel slots, `sfx_write()`, `sfx_init()`, `sfx_update()`, `sfx_play()` with priority and music mask, `sfx_stop_all()`, `sfx_set_music_mask()`, and the three procedural SFX helpers.

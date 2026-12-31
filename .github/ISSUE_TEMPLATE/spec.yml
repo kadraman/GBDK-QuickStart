@@ -1,0 +1,67 @@
+name: Specification
+description: Start an engineering specification for behavior, APIs, assets, or build contracts
+title: "[Spec]: "
+labels:
+  - spec
+  - needs-spec
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this when the change is already an engineering specification, not a vague product idea.
+        Process: [specs/README.md](https://github.com/kadraman/GBDK-QuickStart/blob/main/specs/README.md).
+        Index: [specs/STATUS.md](https://github.com/kadraman/GBDK-QuickStart/blob/main/specs/STATUS.md).
+
+  - type: input
+    id: slug
+    attributes:
+      label: Feature slug
+      description: kebab-case folder name without the NNN- prefix
+      placeholder: scrolling-inventory
+    validations:
+      required: true
+
+  - type: input
+    id: related_issue
+    attributes:
+      label: Related feature or bug issue
+      description: GitHub issue URL, if any
+      placeholder: https://github.com/kadraman/GBDK-QuickStart/issues/N
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - library
+        - gameplay
+        - assets
+        - audio
+        - build
+        - docs
+        - testing
+        - ci
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and requirements
+      description: What and why. Use concrete MUST requirements and avoid implementation detail.
+    validations:
+      required: true
+
+  - type: textarea
+    id: nongoals
+    attributes:
+      label: Non-goals
+    validations:
+      required: true
+
+  - type: textarea
+    id: considerations
+    attributes:
+      label: Compatibility and hardware considerations
+      description: Cover ROM/RAM banking, VBlank timing, memory limits, save compatibility, and emulator or hardware differences where relevant.
