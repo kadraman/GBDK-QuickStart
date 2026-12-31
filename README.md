@@ -639,7 +639,7 @@ GBDK-2020 provides `<gb/sound.h>` for DMG/GBC audio channels. See the [GBDK-2020
 
 ## Contributing and specifications
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for development and pull-request workflows. Behavior changes use the spec-driven process in [specs/README.md](specs/README.md); use [specs/STATUS.md](specs/STATUS.md) to find active and shipped specifications.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development and pull-request workflows. Behavior changes use the spec-driven process in [specs/README.md](specs/README.md); use [specs/STATUS.md](specs/STATUS.md) to find active and shipped specifications. Reconstructed baselines for the existing implementation are indexed there with `origin: reconstructed`.
 
 ---
 

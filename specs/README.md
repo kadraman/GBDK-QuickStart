@@ -27,6 +27,16 @@ As work starts, add `plan.md` and `tasks.md`, copying from [`_templates/`](_temp
 | `plan.md` | Agreed implementation approach, areas touched, and risks. |
 | `tasks.md` | Ordered, checkable units with repository paths and validation. |
 
+## Reconstructed baseline specs
+
+Existing behavior may be documented after implementation. These specs are historical reference contracts; they do not imply that a specification existed when the code was written.
+
+- Store them under `complete/` with `status: complete` and `origin: reconstructed`.
+- Record the full baseline HEAD SHA in `baseline` and the actual reconstruction date in `created` and `updated`.
+- Start from [`_templates/baseline.md`](_templates/baseline.md). Link source evidence and list only checks actually performed, with results and limitations. Never claim unrun tests or emulator sessions passed.
+- Describe actual behavior, including current coupling, limitations, and documentation discrepancies. Do not turn proposals or idealized designs into completed behavior.
+- Index every baseline in [STATUS.md](STATUS.md). Future behavior changes require a new or updated spec.
+
 ## Status lifecycle
 
 `draft` → `specified` → `planned` → `in-progress` → `complete` | `superseded` | `wont-do`
