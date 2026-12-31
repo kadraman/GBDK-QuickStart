@@ -1,0 +1,19 @@
+# Precedence: CLI flags > CODEFENCE_* env vars > codefence-config.yml > built-in defaults.
+# No repository-specific path exclusions; built-in Git scan exclusions still apply.
+# Codefence 0.3.0 does not scan .c/.h files; see docs/codefence.md.
+version: 1
+
+scan:
+  aspects: [code]
+  format: table
+  quiet: false
+  verbose: false
+
+deps:
+  provider: osv
+  scope: changed
+  http2: auto
+
+secret:
+  default_rules: "on"
+  min_confidence: low

@@ -1,0 +1,12 @@
+{
+  "name": "gbdk-quickstart",
+  "private": true,
+  "scripts": {
+    "codefence": "codefence scan --staged",
+    "install:guardrails-ai": "codefence install",
+    "install:guardrails-hooks": "codefence install-hooks"
+  },
+  "devDependencies": {
+    "codefence": "^0.3.0"
+  }
+}

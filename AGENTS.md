@@ -64,3 +64,24 @@ Before finishing any task that changed code or assets:
 3. Run `make romusage` and investigate unexpected bank usage or linker failures.
 4. Run an emulator smoke test for gameplay or hardware-behavior changes when possible.
 5. Fix failures and repeat the relevant checks. Do not report completion while checks are failing unless the user explicitly waives the risk.
+
+## Codefence coverage limitation
+
+Codefence 0.3.0 does not scan `.c` or `.h` files. A passing scan covers only supported file types and dependency manifests; it is not GBDK C security validation. See [the Codefence guide](docs/codefence.md).
+
+<!-- codefence-guardrails:start -->
+## Codefence guardrails (automatic)
+
+**Run scans yourself. Do not wait for the user to ask.**
+
+### Before finishing any task that changed code
+
+1. Run in the terminal: `codefence scan --staged` (or `npm run codefence`).
+2. Fix any findings reported by the scan (dependency manifests in the change set also trigger vulnerability checks).
+3. Repeat until `codefence scan --staged` exits 0.
+
+**Do not** complete the task while scans fail unless the user explicitly waives risk.
+
+Prereqs: `codefence` CLI (`npm i codefence`).
+
+<!-- codefence-guardrails:end -->

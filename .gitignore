@@ -69,3 +69,11 @@ obj/
 __pycache__/
 *.pyc
 *.pyo
+
+# Node.js
+node_modules/
+.codefence/
+
+# Local IDE hooks contain machine-specific absolute paths
+.cursor/hooks.json
+.kiro/hooks.json
