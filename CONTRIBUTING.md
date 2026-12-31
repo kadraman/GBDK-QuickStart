@@ -36,7 +36,7 @@ docs/          User and agent guides
 
 ## Spec-driven changes
 
-Follow [`specs/README.md`](specs/README.md) for the complete process.
+Follow [`specs/README.md`](specs/README.md) for the complete process. Reconstructed baselines for already implemented behavior live in `specs/complete/`, are marked `origin: reconstructed`, and are indexed in [`specs/STATUS.md`](specs/STATUS.md).
 
 1. Open a feature, specification, or bug issue using the GitHub issue forms.
 2. Assign the next ID from [`specs/STATUS.md`](specs/STATUS.md).

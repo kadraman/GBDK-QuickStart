@@ -3,6 +3,8 @@ title: "<Feature Title>"
 id: 0
 slug: "<kebab-slug>"
 status: draft
+origin: original # original | reconstructed
+baseline: "" # Full HEAD SHA; required when origin is reconstructed
 authors: ["<github-handle>"]
 created: "<YYYY-MM-DD>"
 updated: "<YYYY-MM-DD>"
@@ -112,6 +114,10 @@ List follow-ups explicitly out of scope and link a GitHub issue for each.
 ## Open Questions
 
 List unresolved decisions. Resolve or explicitly defer them before marking the spec `complete`.
+
+## Evidence and Verification
+
+For reconstructed baselines, link exact source evidence and list only checks actually performed, with dates, results, and limitations. Distinguish source inspection from build, emulator, and physical-hardware validation. Never mark an unrun check as passed.
 
 ## References
 
