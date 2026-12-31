@@ -1,10 +1,11 @@
 # Specification status index
 
-Assign the next feature ID as **009** (one past the highest ID in use). Process: [README.md](README.md).
+Assign the next feature ID as **010** (one past the highest ID in use). Process: [README.md](README.md).
 
 ## Active (`specs/features/`)
 
 - **008** `framework-example-separation` — draft — build — origin: original — [spec](features/008-framework-example-separation/spec.md) — [issue](https://github.com/kadraman/GBDK-QuickStart/issues/10)
+- **009** `reusable-sfx-library` — draft — audio — origin: original — [spec](features/009-reusable-sfx-library/spec.md) — [issue](https://github.com/kadraman/GBDK-QuickStart/issues/12)
 
 ## Complete (`specs/complete/`)
 
