@@ -1,10 +1,10 @@
 # Specification status index
 
-Assign the next feature ID as **008** (one past the highest ID in use). Process: [README.md](README.md).
+Assign the next feature ID as **009** (one past the highest ID in use). Process: [README.md](README.md).
 
 ## Active (`specs/features/`)
 
-None yet. Create `specs/features/NNN-slug/spec.md` from [`_templates/spec.md`](_templates/spec.md).
+- **008** `framework-example-separation` — draft — build — origin: original — [spec](features/008-framework-example-separation/spec.md) — [issue](https://github.com/kadraman/GBDK-QuickStart/issues/10)
 
 ## Complete (`specs/complete/`)
 
