@@ -2,12 +2,12 @@
 title: "Framework and Example Separation"
 id: 8
 slug: "framework-example-separation"
-status: draft
+status: planned
 origin: original
 baseline: ""
 authors: ["@kadraman"]
 created: "2026-12-31"
-updated: "2026-12-31"
+updated: "2027-01-01"
 issue: "https://github.com/kadraman/GBDK-QuickStart/issues/10"
 area: build
 ---
@@ -251,9 +251,12 @@ Document any check that could not be run rather than claiming it passed.
 
 None proposed in this spec.
 
+## Approved Decisions
+
+- On 2027-01-01, the example-supplied `int16_t` state registration API, `framework.mk` variables/object mappings, generator contract, and temporary forced-bank evidence gate were approved in [plan.md](plan.md) and [tasks.md](tasks.md).
+
 ## Open Questions
 
-- The exact example-supplied state registration API and `framework.mk` variable names are implementation decisions. They MUST be documented in `plan.md` before this spec advances to `planned`.
 - The minimal example's exact text and palette presentation may be chosen during implementation without changing its static-screen acceptance criteria.
 
 ## Evidence and Verification
